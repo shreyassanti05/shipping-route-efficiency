@@ -32,7 +32,7 @@ streamlit run app.py
 
 ## Project Structure
 
-```
+```text
 shipping-route-efficiency/
 ├── data/                    # Dataset files
 ├── outputs/                 # Generated CSV reports
@@ -52,3 +52,9 @@ shipping-route-efficiency/
 ## Tech Stack
 
 Python | Pandas | Plotly | Streamlit | Scikit-learn
+
+## Interview Talking Points
+
+- **Why did you choose Streamlit?** Streamlit allows for rapid prototyping of data-driven web applications in pure Python. It’s perfect for creating interactive logistics dashboards for stakeholders without needing a separate frontend team.
+- **How does the ML delay prediction work?** It uses Scikit-learn to train a model (likely Random Forest or Regression) on historical shipping data, analyzing features like route distance, ship mode, and factory location to predict the likelihood of an order delay.
+- **What data processing did you perform?** I used Pandas for extensive preprocessing (cleaning missing values, normalizing dates) and feature engineering (calculating route efficiency scores, generating KPI metrics) to prepare the raw dataset for visualization and ML.
